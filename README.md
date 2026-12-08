@@ -19,7 +19,6 @@
 <img src="https://komarev.com/ghpvc/?username=adeebjamil&style=for-the-badge&color=637545&labelColor=151a0e&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/adeebjamil?style=for-the-badge&logo=github&color=4f5e37&labelColor=151a0e" alt="Followers" />
 <img src="https://img.shields.io/github/stars/adeebjamil?style=for-the-badge&logo=github&color=7a8f57&labelColor=151a0e" alt="Stars" />
-<a href="https://wakatime.com/@018dccc1-472c-4865-9cdf-46e88a3178c1"><img src="https://wakatime.com/badge/user/018dccc1-472c-4865-9cdf-46e88a3178c1.svg?style=for-the-badge" alt="WakaTime" /></a>
 
 </div>
 
