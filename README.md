@@ -94,63 +94,6 @@ const adeeb = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
-## 🔴 `> featured --projects`
-
-<!-- Screenshots live in ./assets -->
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://portfolio-adeeb.vercel.app"><img src="./assets/portfolio.png" alt="Portfolio" width="100%" /></a><br/>
-      <b>🌐 Portfolio</b><br/>
-      <sub>Next.js · TypeScript · Tailwind</sub><br/>
-      <a href="https://github.com/adeebjamil/Portfolio-adeeb">Code</a> · <a href="https://portfolio-adeeb.vercel.app">Live</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://oms-frontend-beta.vercel.app"><img src="./assets/oms.png" alt="OMS" width="100%" /></a><br/>
-      <b>📦 Order Management System</b><br/>
-      <sub>TypeScript · Node.js · Express</sub><br/>
-      <a href="https://github.com/adeebjamil/OMS-Frontend">Frontend</a> · <a href="https://github.com/adeebjamil/OMS-Backend">Backend</a> · <a href="https://oms-frontend-beta.vercel.app">Live</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://school-management-theta-five.vercel.app"><img src="./assets/school.png" alt="School Management" width="100%" /></a><br/>
-      <b>🎓 School Management</b><br/>
-      <sub>Next.js · Python API</sub><br/>
-      <a href="https://github.com/adeebjamil/school-management">Frontend</a> · <a href="https://github.com/adeebjamil/school-management-api">API</a> · <a href="https://school-management-theta-five.vercel.app">Live</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://invoice-scapper-frontend.vercel.app"><img src="./assets/invoice.png" alt="Invoice Scraper" width="100%" /></a><br/>
-      <b>🧾 Invoice Scraper</b><br/>
-      <sub>React · Python</sub><br/>
-      <a href="https://github.com/adeebjamil/invoice-scapper-frontend">Frontend</a> · <a href="https://github.com/adeebjamil/invoice-scrapper-backend">Backend</a> · <a href="https://invoice-scapper-frontend.vercel.app">Live</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://99-homes.vercel.app"><img src="./assets/homes.png" alt="99Homes" width="100%" /></a><br/>
-      <b>🏠 99Homes</b><br/>
-      <sub>Next.js · TypeScript</sub><br/>
-      <a href="https://github.com/adeebjamil/99Homes">Code</a> · <a href="https://99-homes.vercel.app">Live</a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://3-d-models-pi.vercel.app"><img src="./assets/models3d.png" alt="3D Models" width="100%" /></a><br/>
-      <b>🧊 3D Models Showcase</b><br/>
-      <sub>JavaScript · Three.js</sub><br/>
-      <a href="https://github.com/adeebjamil/3D-Models">Code</a> · <a href="https://3-d-models-pi.vercel.app">Live</a>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/adeebjamil/OMS-Frontend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adeebjamil&repo=OMS-Frontend&bg_color=0D0000&title_color=FF1E1E&icon_color=FF3B3B&text_color=FFB3B3&border_color=FF1E1E&border_radius=12" alt="OMS-Frontend" /></a>
-<a href="https://github.com/adeebjamil/Portfolio-adeeb"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adeebjamil&repo=Portfolio-adeeb&bg_color=0D0000&title_color=FF1E1E&icon_color=FF3B3B&text_color=FFB3B3&border_color=FF1E1E&border_radius=12" alt="Portfolio-adeeb" /></a>
-
-<a href="https://github.com/adeebjamil?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20106%2B%20repos-FF1E1E?style=for-the-badge&logo=github&logoColor=white" alt="All repos" /></a>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
-
 ## 🔴 `> demo --watch`
 
 <div align="center">
