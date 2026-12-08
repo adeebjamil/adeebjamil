@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Adeeb Jamil animated banner" />
+<img width="100%" src="./assets/banner.svg?v=olive" alt="Adeeb Jamil animated banner" />
 
 <a href="https://portfolio-adeeb.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=7A8F57&center=true&vCenter=true&multiline=false&width=720&height=50&lines=Hey+there%2C+I'm+Adeeb+%F0%9F%91%8B;Building+fast%2C+clean+web+experiences;Next.js+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+Python;106%2B+public+repos+and+counting+%F0%9F%9A%80;Open+to+collaborations+and+freelance+work" alt="Typing intro" />
@@ -25,7 +25,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## 🟢 `> whoami`
+## <img src="./assets/dot.svg" height="20" /> `> whoami`
 
 <img align="right" width="300" alt="Coding octocat" src="https://octodex.github.com/images/daftpunktocat-guy.gif" />
 
@@ -48,7 +48,7 @@ const adeeb = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## 🟢 `> stack --list`
+## <img src="./assets/dot.svg" height="20" /> `> stack --list`
 
 <table align="center">
   <tr>
@@ -71,12 +71,12 @@ const adeeb = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## 🟢 `> git stats`
+## <img src="./assets/dot.svg" height="20" /> `> git stats`
 
 <div align="center">
 
-<img height="170" src="./assets/stats.svg" alt="GitHub stats" />
-<img height="170" src="./assets/langs.svg" alt="Top languages" />
+<img height="170" src="./assets/stats.svg?v=olive" alt="GitHub stats" />
+<img height="170" src="./assets/langs.svg?v=olive" alt="Top languages" />
 
 <br/><br/>
 
@@ -84,7 +84,7 @@ const adeeb = {
 
 <br/><br/>
 
-<img width="98%" src="./assets/activity.svg" alt="Contribution activity graph" />
+<img width="98%" src="./assets/activity.svg?v=olive" alt="Contribution activity graph" />
 
 <br/><br/>
 
@@ -94,7 +94,7 @@ const adeeb = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## 🟢 `> demo --watch`
+## <img src="./assets/dot.svg" height="20" /> `> demo --watch`
 
 <div align="center">
 
@@ -119,12 +119,12 @@ const adeeb = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## 🟢 `> snake --eat-contributions`
+## <img src="./assets/dot.svg" height="20" /> `> snake --eat-contributions`
 
 <div align="center">
 
 <!-- Regenerated daily by .github/workflows/snake.yml -->
-<img width="100%" src="./assets/snake.svg" alt="Contribution snake" />
+<img width="100%" src="./assets/snake.svg?v=olive" alt="Contribution snake" />
 
 </div>
 
