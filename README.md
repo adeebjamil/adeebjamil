@@ -75,8 +75,8 @@ const adeeb = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=adeebjamil&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=0D0000&title_color=FF1E1E&icon_color=FF3B3B&text_color=FFB3B3&border_color=FF1E1E&ring_color=FF1E1E&border_radius=12" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adeebjamil&layout=compact&langs_count=8&bg_color=0D0000&title_color=FF1E1E&text_color=FFB3B3&border_color=FF1E1E&border_radius=12" alt="Top languages" />
+<img height="170" src="./assets/stats.svg" alt="GitHub stats" />
+<img height="170" src="./assets/langs.svg" alt="Top languages" />
 
 <br/><br/>
 
@@ -84,7 +84,7 @@ const adeeb = {
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=adeebjamil&bg_color=0D0000&color=FFB3B3&line=FF1E1E&point=FF6B6B&area=true&area_color=8B0000&title_color=FF1E1E&hide_border=false&border_color=FF1E1E&radius=12" alt="Contribution activity graph" />
+<img width="98%" src="./assets/activity.svg" alt="Contribution activity graph" />
 
 <br/><br/>
 
