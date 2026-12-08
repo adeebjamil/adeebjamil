@@ -1,104 +1,81 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:2c5364&text=Adeeb%20Jamil&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Open-Source%20Enthusiast&descAlignY=58&descSize=20&animation=fadeIn" alt="Adeeb Jamil banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:1a0000,45:8b0000,100:ff1e1e&text=ADEEB%20JAMIL&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Open-Source%20Enthusiast&descAlignY=62&descSize=20&animation=twinkling" alt="Adeeb Jamil banner" />
 
 <a href="https://adeebjamil.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=6FDA44&center=true&vCenter=true&width=640&height=45&lines=Building+fast%2C+clean+web+experiences;Next.js+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TypeScript;Open+to+collaborations+and+ideas" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=FF3B3B&center=true&vCenter=true&width=640&height=45&lines=Building+fast%2C+clean+web+experiences;Next.js+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TypeScript;Open+to+collaborations+and+ideas" alt="Typing intro" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-adeebjamil.github.io-6FDA44?style=for-the-badge&logo=githubpages&logoColor=black)](https://adeebjamil.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adeebjamil)
-[![Gmail](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adeebjamil@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-adeebjamil.github.io-ff1e1e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=1a0000)](https://adeebjamil.github.io)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-b30000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0000)](https://www.linkedin.com/in/adeebjamil)
+[![Gmail](https://img.shields.io/badge/EMAIL-SAY%20HELLO-ff3b3b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0000)](mailto:adeebjamil@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=adeebjamil&style=flat-square&color=6FDA44&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/adeebjamil?style=flat-square&logo=github&color=2c5364)
-![Stars](https://img.shields.io/github/stars/adeebjamil?style=flat-square&logo=github&color=2c5364)
+![Views](https://komarev.com/ghpvc/?username=adeebjamil&style=for-the-badge&color=ff1e1e&labelColor=1a0000&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/adeebjamil?style=for-the-badge&logo=github&color=b30000&labelColor=1a0000)
+![Stars](https://img.shields.io/github/stars/adeebjamil?style=for-the-badge&logo=github&color=ff3b3b&labelColor=1a0000)
 [![WakaTime](https://wakatime.com/badge/user/018dccc1-472c-4865-9cdf-46e88a3178c1.svg)](https://wakatime.com/@018dccc1-472c-4865-9cdf-46e88a3178c1)
 
 </div>
 
-<!-- ═══════════════ ABOUT ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
-## `> whoami`
+## 🔴 `> whoami`
 
 ```ts
 const adeeb = {
-  role:      "Full-Stack Developer",
-  focus:     ["Web Development", "Clean UI", "Scalable Backends"],
-  learning:  "Advanced Next.js",
-  building:  "My Portfolio Website",
+  role:       "Full-Stack Developer",
+  focus:      ["Web Development", "Clean UI", "Scalable Backends"],
+  learning:   "Advanced Next.js",
+  building:   "My Portfolio Website",
   askMeAbout: ["React", "Next.js", "Node.js", "Tailwind"],
-  mindset:   "Curious. Consistent. Always shipping.",
-  reachMe:   "adeebjamil@gmail.com",
+  mindset:    "Curious. Consistent. Always shipping.",
+  reachMe:    "adeebjamil@gmail.com",
 };
 ```
 
-> I'm a developer focused on elegant, functional digital experiences, driven by curiosity and the urge to build things that actually make a difference.
+> 🩸 I build elegant, functional digital experiences, driven by curiosity and the urge to ship things that actually matter.
 
-<!-- ═══════════════ STACK ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
-## `> stack --list`
+## 🔴 `> stack --list`
 
 <table align="center">
   <tr>
-    <td align="center" width="140"><b>Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,bootstrap&theme=dark" alt="Frontend" />
-    </td>
+    <td align="center" width="140"><b>🔥 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,bootstrap&theme=dark" alt="Frontend" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Backend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python&theme=dark" alt="Backend" />
-    </td>
+    <td align="center"><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python&theme=dark" alt="Backend" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&theme=dark" alt="Languages" />
-    </td>
+    <td align="center"><b>💻 Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&theme=dark" alt="Languages" /></td>
   </tr>
   <tr>
-    <td align="center"><b>CMS &amp; Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode&theme=dark" alt="Tools" />
-    </td>
+    <td align="center"><b>🧰 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode&theme=dark" alt="Tools" /></td>
   </tr>
 </table>
 
-<!-- ═══════════════ STATS ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
-## `> git stats`
+## 🔴 `> git stats`
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=adeebjamil&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=12" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adeebjamil&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&border_radius=12" alt="Top languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=adeebjamil&background=0D0000&ring=FF1E1E&fire=FF4D4D&currStreakNum=FF3B3B&sideNums=FF3B3B&currStreakLabel=FF6B6B&sideLabels=FF6B6B&dates=C25A5A&border=FF1E1E&stroke=3A0A0A&border_radius=12" alt="GitHub streak" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=adeebjamil&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adeebjamil&theme=tokyo-night&hide_border=true&area=true&custom_title=Coding%20Activity&radius=8" alt="Activity graph" />
+<img width="95%" src="https://ghchart.rshah.org/ff1e1e/adeebjamil" alt="Contribution chart" />
 
 </div>
 
-<!-- ═══════════════ SNAKE ═══════════════ -->
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adeebjamil/adeebjamil/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adeebjamil/adeebjamil/output/github-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/adeebjamil/adeebjamil/output/github-snake.svg">
-  </picture>
-</div>
-
-<!-- ═══════════════ TROPHIES ═══════════════ -->
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=adeebjamil&theme=nord&row=1&column=6&margin-w=12&margin-h=12&no-frame=true" alt="Trophies" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
 
@@ -106,9 +83,8 @@ const adeeb = {
 
 ### ⭐ Like what you see? Star a repo or say hi!
 
-<sub>Random dev joke of the day</sub><br/>
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Dev joke" />
+<img src="https://readme-jokes.vercel.app/api?bgColor=0D0000&qColor=FF3B3B&aColor=FFB3B3&borderColor=FF1E1E" alt="Dev joke" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2c5364,50:203a43,100:0f2027&section=footer" alt="Footer wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:ff1e1e,55:8b0000,100:1a0000&section=footer" alt="Footer wave" />
 
 </div>
