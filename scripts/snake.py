@@ -29,12 +29,40 @@ H = TOP + 7 * (S + G) + PAD
 EMPTY = "#151a0e"
 COLORS = ["#151a0e", "#2f3921", "#4a5734", "#5a6b3f", "#7a8f57"]
 
-# Boustrophedon path over every column
-order = []
-for c in range(cols):
-    rows = range(7) if c % 2 == 0 else range(6, -1, -1)
-    order += [(c, r) for r in rows]
-STEP = 0.06
+# Unpredictable hunt: wander to a random nearby contribution, mixing row/column steps randomly
+import random
+rng = random.Random()
+food = {p for p, v in grid.items() if v > 0}
+pos = (rng.randrange(cols), rng.randrange(7))
+order = [pos]
+def step_to(a, b):
+    path, (c, r) = [], a
+    while (c, r) != b:
+        moves = []
+        if c != b[0]: moves.append((c + (1 if b[0] > c else -1), r))
+        if r != b[1]: moves.append((c, r + (1 if b[1] > r else -1)))
+        if rng.random() < 0.18:  # random detour that keeps it surprising
+            dc, dr = rng.choice([(1, 0), (-1, 0), (0, 1), (0, -1)])
+            if 0 <= c + dc < cols and 0 <= r + dr < 7:
+                moves = [(c + dc, r + dr)]
+        c, r = rng.choice(moves)
+        path.append((c, r))
+    return path
+while food:
+    near = sorted(food, key=lambda p: abs(p[0] - pos[0]) + abs(p[1] - pos[1]) + rng.random() * 6)
+    target = rng.choice(near[:3])
+    for p in step_to(pos, target):
+        order.append(p)
+        food.discard(p)
+    pos = target
+for _ in range(rng.randint(8, 16)):  # victory lap wander
+    c, r = order[-1]
+    opts = [(c + dc, r + dr) for dc, dr in [(1, 0), (-1, 0), (0, 1), (0, -1)] if 0 <= c + dc < cols and 0 <= r + dr < 7]
+    order.append(rng.choice(opts))
+first = {}
+for i, p in enumerate(order):
+    first.setdefault(p, i)
+STEP = 0.09
 D = len(order) * STEP + 2.0  # seconds incl. pause at end
 center = lambda c, r: (PAD + c * (S + G) + S / 2, TOP + r * (S + G) + S / 2)
 
@@ -43,10 +71,8 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
        '<feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/>'
        '<feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
        f'<rect width="{W}" height="{H}" rx="12" fill="#0b0d07" stroke="#637545" stroke-opacity=".5"/>']
-for i, (c, r) in enumerate(order):
-    if (c, r) not in grid:
-        continue
-    lvl = grid[(c, r)]
+for (c, r), lvl in sorted(grid.items()):
+    i = first.get((c, r), 0)
     x, y = PAD + c * (S + G), TOP + r * (S + G)
     if lvl == 0:
         out.append(f'<rect x="{x}" y="{y}" width="{S}" height="{S}" rx="3" fill="{EMPTY}"/>')

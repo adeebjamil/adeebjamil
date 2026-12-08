@@ -59,15 +59,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-<img width="100%" src="./assets/h_demo.svg" alt="demo --watch" />
-
-<div align="center">
-<!-- Replace the link with your own demo video (YouTube or https://github.com/user-attachments/assets/...) -->
-<a href="https://portfolio-adeeb.vercel.app"><img width="100%" src="./assets/demo.svg" alt="Watch demo" /></a>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
-
 <img width="100%" src="./assets/h_snake.svg" alt="snake" />
 
 <div align="center">

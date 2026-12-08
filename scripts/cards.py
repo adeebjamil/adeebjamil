@@ -96,34 +96,6 @@ shine = (f'<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color=
          f'<stop offset=".5" stop-color="{O["pale"]}" stop-opacity=".18"/><stop offset="1" stop-color="{O["pale"]}" stop-opacity="0"/></linearGradient>')
 save("stack.svg", W, H, b, tint + shine)
 
-# ───────────────────────── demo video player ─────────────────────────
-W, H = 1000, 420
-b = f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="{O["bg"]}" stroke="{O["main"]}" stroke-opacity=".7"/>'
-# fake browser bar
-b += f'<rect x="20" y="20" width="{W-40}" height="34" rx="10" fill="{O["bg2"]}"/>'
-for i, c in enumerate([O["main"], O["m2"], O["m3"]]):
-    b += f'<circle cx="{42+i*20}" cy="37" r="6" fill="{c}"/>'
-b += f'<rect x="120" y="27" width="{W-260}" height="20" rx="10" fill="{O["bg"]}"/><text x="136" y="41" style="{MONO};font-size:12px" fill="{O["m3"]}">portfolio-adeeb.vercel.app</text>'
-# screen with moving "UI" blocks
-b += f'<rect x="20" y="64" width="{W-40}" height="290" rx="10" fill="{O["bg2"]}"/>'
-b += f'<g opacity=".55"><rect x="50" y="94" width="260" height="22" rx="6" fill="{O["main"]}"/><rect x="50" y="128" width="380" height="12" rx="6" fill="{O["dark"]}"/><rect x="50" y="150" width="330" height="12" rx="6" fill="{O["dark"]}"/>'
-b += f'<rect x="50" y="182" width="110" height="34" rx="17" fill="{O["m2"]}"/><rect x="172" y="182" width="110" height="34" rx="17" fill="none" stroke="{O["m2"]}"/></g>'
-for k in range(3):
-    x = 560 + k * 130
-    b += (f'<rect x="{x}" y="100" width="110" height="150" rx="10" fill="{O["dark"]}" opacity=".7">'
-          f'<animate attributeName="y" values="100;88;100" dur="{3+k*.6:.1f}s" repeatCount="indefinite"/></rect>')
-# play button
-b += (f'<circle cx="{W/2}" cy="210" r="56" fill="{O["main"]}" opacity=".25"><animate attributeName="r" values="46;66;46" dur="2s" repeatCount="indefinite"/>'
-      f'<animate attributeName="opacity" values=".4;0;.4" dur="2s" repeatCount="indefinite"/></circle>')
-b += f'<circle cx="{W/2}" cy="210" r="42" fill="{O["main"]}" filter="url(#glow)"/>'
-b += f'<path d="M{W/2-12},190 L{W/2+20},210 L{W/2-12},230 Z" fill="{O["pale"]}"/>'
-# controls
-b += f'<rect x="40" y="374" width="{W-80}" height="6" rx="3" fill="{O["line"]}"/>'
-b += (f'<rect x="40" y="374" width="0" height="6" rx="3" fill="{O["m3"]}"><animate attributeName="width" values="0;{W-80}" dur="12s" repeatCount="indefinite"/></rect>')
-b += f'<text x="40" y="404" style="{MONO};font-size:13px" fill="{O["m3"]}">▶  Watch the demo</text>'
-b += f'<text x="{W-40}" y="404" text-anchor="end" style="{MONO};font-size:13px" fill="{O["m2"]}">HD · 1080p</text>'
-save("demo.svg", W, H, b)
-
 # ───────────────────────── thanks footer ─────────────────────────
 W, H = 1000, 150
 b = ""
@@ -136,7 +108,7 @@ b += f'<text x="{W/2}" y="120" text-anchor="middle" style="{MONO};font-size:15px
 save("thanks.svg", W, H, b)
 # ───────────────────────── section headings ─────────────────────────
 for slug, cmd in [("whoami", "whoami"), ("stack", "stack --list"), ("stats", "git stats"),
-                  ("demo", "demo --watch"), ("snake", "snake --eat-contributions")]:
+                  ("snake", "snake --eat-contributions")]:
     W, H = 1000, 56
     b = (f'<circle cx="18" cy="26" r="7" fill="{O["m3"]}"/><circle cx="18" cy="26" r="7" fill="none" stroke="{O["m3"]}">'
          f'<animate attributeName="r" values="7;15" dur="1.8s" repeatCount="indefinite"/>'
