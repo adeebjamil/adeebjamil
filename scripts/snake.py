@@ -26,8 +26,8 @@ cols = max(c for c, _ in grid) + 1
 S, G, PAD, TOP = 12, 3, 16, 16          # cell size, gap, padding
 W = PAD * 2 + cols * (S + G)
 H = TOP + 7 * (S + G) + PAD
-EMPTY = "#1a0505"
-COLORS = ["#1a0505", "#5c0a0a", "#9e0f0f", "#d91414", "#ff3b3b"]
+EMPTY = "#151a0e"
+COLORS = ["#151a0e", "#2f3921", "#4a5734", "#5a6b3f", "#7a8f57"]
 
 # Boustrophedon path over every column
 order = []
@@ -42,7 +42,7 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
        '<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">'
        '<feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/>'
        '<feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
-       f'<rect width="{W}" height="{H}" rx="12" fill="#0d0000" stroke="#ff1e1e" stroke-opacity=".5"/>']
+       f'<rect width="{W}" height="{H}" rx="12" fill="#0b0d07" stroke="#637545" stroke-opacity=".5"/>']
 for i, (c, r) in enumerate(order):
     if (c, r) not in grid:
         continue
@@ -62,7 +62,7 @@ path = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
 move_frac = len(order) * STEP / D
 for k, (size, op) in enumerate([(11, 1), (10, .9), (9, .75), (8, .6), (7, .45), (6, .3)]):
     out.append(f'<rect x="{-size/2}" y="{-size/2}" width="{size}" height="{size}" rx="{size/2.5:.1f}" '
-               f'fill="#ff1e1e" fill-opacity="{op}" filter="url(#glow)">'
+               f'fill="#637545" fill-opacity="{op}" filter="url(#glow)">'
                f'<animateMotion dur="{D:.2f}s" repeatCount="indefinite" begin="-{D - k*STEP*1.0:.2f}s" '
                f'keyPoints="0;1;1" keyTimes="0;{move_frac:.4f};1" calcMode="linear" path="{path}"/></rect>')
 out.append("</svg>")

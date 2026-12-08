@@ -62,19 +62,19 @@ while (counts or days).get(d, 0) > 0:
 
 STYLE = """<style>
 * { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
-.t { font-size: 18px; font-weight: 700; fill: #ff1e1e; }
-.l { font-size: 14px; fill: #ffb3b3; }
+.t { font-size: 18px; font-weight: 700; fill: #637545; }
+.l { font-size: 14px; fill: #c9d3b4; }
 .v { font-size: 14px; font-weight: 700; fill: #ffffff; }
 .fade { animation: fade .8s ease both; }
 @keyframes fade { from { opacity: .2 } to { opacity: 1 } }
 .grow { }
 
-.draw { filter: drop-shadow(0 0 4px #ff1e1e); }
+.draw { filter: drop-shadow(0 0 4px #637545); }
 
 .pulse { animation: pulse 2s ease-in-out infinite; }
 @keyframes pulse { 0%,100% { opacity: .5 } 50% { opacity: 1 } }
 </style>"""
-FRAME = '<rect x="1" y="1" width="{w}" height="{h}" rx="12" fill="#0d0000" stroke="#ff1e1e"/>'
+FRAME = '<rect x="1" y="1" width="{w}" height="{h}" rx="12" fill="#0b0d07" stroke="#637545"/>'
 
 
 def save(name, w, h, body):
@@ -92,21 +92,21 @@ body = f'<text x="25" y="38" class="t">{user.get("name") or USER}\'s GitHub Stat
 for i, (ic, label, val) in enumerate(rows):
     y = 72 + i * 26
     body += (f'<g class="fade" style="animation-delay:{.15*i+.2:.2f}s">'
-             f'<text x="25" y="{y}" class="l" fill="#ff3b3b" style="fill:#ff3b3b">{ICONS[ic]}</text>'
+             f'<text x="25" y="{y}" class="l" fill="#7a8f57" style="fill:#7a8f57">{ICONS[ic]}</text>'
              f'<text x="48" y="{y}" class="l">{label}:</text><text x="220" y="{y}" class="v">{val}</text></g>')
 # ring with rank-ish score
 score = min(100, int(total / 10 + stars * 2 + len(own) / 2))
 grade = "A+" if score >= 90 else "A" if score >= 70 else "B+" if score >= 50 else "B"
 C = 2 * 3.1416 * 46
-body += (f'<g transform="translate(370,110)"><circle r="46" fill="none" stroke="#3a0a0a" stroke-width="8"/>'
-         f'<circle r="46" fill="none" stroke="#ff1e1e" stroke-width="8" stroke-linecap="round" transform="rotate(-90)" '
+body += (f'<g transform="translate(370,110)"><circle r="46" fill="none" stroke="#2a331d" stroke-width="8"/>'
+         f'<circle r="46" fill="none" stroke="#637545" stroke-width="8" stroke-linecap="round" transform="rotate(-90)" '
          f'stroke-dasharray="{C:.1f}" stroke-dashoffset="{C*(1-score/100):.1f}"><animate attributeName="stroke-dashoffset" '
          f'from="{C:.1f}" to="{C*(1-score/100):.1f}" dur="1.5s" fill="freeze"/></circle>'
          f'<text y="10" text-anchor="middle" style="font-size:28px;font-weight:800;fill:#fff">{grade}</text></g>')
 save("stats.svg", 467, 240, body)
 
 # ── languages card ──
-PALETTE = ["#ff1e1e", "#ff4d4d", "#ff7a7a", "#d40000", "#a30000", "#ffb3b3", "#7a0000", "#ff9999"]
+PALETTE = ["#637545", "#86995f", "#9fae7c", "#5a6b3f", "#4a5734", "#c9d3b4", "#37422a", "#b2bf96"]
 top = langs.most_common(8)
 n = sum(c for _, c in top) or 1
 body = '<text x="25" y="38" class="t">Most Used Languages</text>'
@@ -120,7 +120,7 @@ body += f'<clipPath id="bc"><rect x="25" y="55" width="300" height="10" rx="5"/>
 for i, (lang, c) in enumerate(top):
     cx, cy = 25 + (i % 2) * 160, 92 + (i // 2) * 26
     body += (f'<g class="fade" style="animation-delay:{.12*i+.4:.2f}s"><circle cx="{cx+5}" cy="{cy-5}" r="5" fill="{PALETTE[i]}"/>'
-             f'<text x="{cx+16}" y="{cy}" class="l">{lang} <tspan class="v" style="font-weight:400;fill:#ff8080">{100*c/n:.1f}%</tspan></text></g>')
+             f'<text x="{cx+16}" y="{cy}" class="l">{lang} <tspan class="v" style="font-weight:400;fill:#a5b485">{100*c/n:.1f}%</tspan></text></g>')
 save("langs.svg", 350, 200, body)
 
 # ── activity graph (last 31 days) ──
@@ -134,18 +134,18 @@ py = lambda v: H - B - v * (H - T - B) / mx
 line = " ".join(f"{px(i):.1f},{py(v):.1f}" for i, v in enumerate(vals))
 area = f"{px(0):.1f},{H-B} {line} {px(len(vals)-1):.1f},{H-B}"
 body = f'<text x="{W/2}" y="38" text-anchor="middle" class="t">{user.get("name") or USER}\'s Contribution Graph (last 31 days)</text>'
-body += '<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff1e1e" stop-opacity=".55"/><stop offset="1" stop-color="#ff1e1e" stop-opacity="0"/></linearGradient></defs>'
+body += '<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#637545" stop-opacity=".55"/><stop offset="1" stop-color="#637545" stop-opacity="0"/></linearGradient></defs>'
 for k in range(5):
     v = mx * k / 4
     y = py(v)
-    body += f'<line x1="{L}" y1="{y:.1f}" x2="{W-R}" y2="{y:.1f}" stroke="#3a0a0a"/><text x="{L-10}" y="{y+4:.1f}" text-anchor="end" class="l" style="font-size:11px">{v:.0f}</text>'
+    body += f'<line x1="{L}" y1="{y:.1f}" x2="{W-R}" y2="{y:.1f}" stroke="#2a331d"/><text x="{L-10}" y="{y+4:.1f}" text-anchor="end" class="l" style="font-size:11px">{v:.0f}</text>'
 for i, d in enumerate(last):
     if i % 3 == 0:
         body += f'<text x="{px(i):.1f}" y="{H-B+20}" text-anchor="middle" class="l" style="font-size:11px">{d.day}</text>'
 body += f'<polygon points="{area}" fill="url(#ag)" class="fade" style="animation-delay:.8s"/>'
-body += f'<polyline points="{line}" fill="none" stroke="#ff1e1e" stroke-width="2.5" class="draw"/>'
+body += f'<polyline points="{line}" fill="none" stroke="#637545" stroke-width="2.5" class="draw"/>'
 for i, v in enumerate(vals):
-    body += f'<circle cx="{px(i):.1f}" cy="{py(v):.1f}" r="3.5" fill="#ff6b6b" class="fade" style="animation-delay:{.05*i+.5:.2f}s"/>'
+    body += f'<circle cx="{px(i):.1f}" cy="{py(v):.1f}" r="3.5" fill="#97a873" class="fade" style="animation-delay:{.05*i+.5:.2f}s"/>'
 body += f'<text x="{W/2}" y="{H-8}" text-anchor="middle" class="l" style="font-size:12px">Days</text>'
 save("activity.svg", W, H, body)
 print(f"stars={stars} repos={len(own)} total={total} streak={current}/{longest} langs={top[:3]} days_with_counts={len(counts)}")
