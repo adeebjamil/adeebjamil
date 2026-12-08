@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=adeebjamil&style=for-the-badge&color=637545&labelColor=151a0e&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://api.visitorbadge.io/api/visitors?path=github.com%2Fadeebjamil&label=PROFILE%20VIEWS&labelColor=%23151a0e&countColor=%23637545&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/adeebjamil?style=for-the-badge&logo=github&color=4f5e37&labelColor=151a0e" alt="Followers" />
 <img src="https://img.shields.io/github/stars/adeebjamil?style=for-the-badge&logo=github&color=7a8f57&labelColor=151a0e" alt="Stars" />
 
@@ -24,53 +24,23 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## <img src="./assets/dot.svg" height="20" /> `> whoami`
+<img width="100%" src="./assets/h_whoami.svg" alt="whoami" />
 
-<img align="right" width="300" alt="Coding octocat" src="https://octodex.github.com/images/daftpunktocat-guy.gif" />
-
-```js
-const adeeb = {
-  location:   "Bengaluru, India 🇮🇳",
-  role:       "Full-Stack Developer",
-  focus:      ["Web Development", "Clean UI", "Scalable Backends"],
-  currently:  "Shipping production sites for clients in Dubai & Saudi 🌍",
-  learning:   "Advanced Next.js · System Design",
-  askMeAbout: ["React", "Next.js", "Node.js", "Tailwind", "Astro"],
-  mindset:    "Curious. Consistent. Always shipping.",
-  reachMe:    "adeebjamil@gmail.com",
-};
-```
-
-> 🌿 I build elegant, functional digital experiences, driven by curiosity and the urge to ship things that actually matter.
-
-<br clear="right"/>
+<div align="center">
+<img width="100%" src="./assets/whoami.svg" alt="whoami terminal" />
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## <img src="./assets/dot.svg" height="20" /> `> stack --list`
+<img width="100%" src="./assets/h_stack.svg" alt="stack --list" />
 
-<table align="center">
-  <tr>
-    <td align="center" width="150"><b>🔥 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,astro,tailwind,bootstrap,threejs&theme=dark" alt="Frontend" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,php,mongodb,mysql&theme=dark" alt="Backend" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>💻 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,ts,python,php,c,cpp&theme=dark" alt="Languages" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧰 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,wordpress,figma&theme=dark" alt="Tools" /></td>
-  </tr>
-</table>
+<div align="center">
+<img width="100%" src="./assets/stack.svg" alt="Tech stack: HTML, CSS, JS, TS, React, Next.js, Vue, Astro, Tailwind, Bootstrap, Three.js, Node.js, Express, Python, FastAPI, PHP, MongoDB, MySQL, C, C++, Git, GitHub, VS Code, Vercel, Postman, WordPress, Figma" />
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## <img src="./assets/dot.svg" height="20" /> `> git stats`
+<img width="100%" src="./assets/h_stats.svg" alt="git stats" />
 
 <div align="center">
 
@@ -85,40 +55,20 @@ const adeeb = {
 
 <img width="98%" src="./assets/activity.svg?v=olive" alt="Contribution activity graph" />
 
-<br/><br/>
-
-<img width="95%" src="https://ghchart.rshah.org/637545/adeebjamil" alt="Contribution chart" />
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## <img src="./assets/dot.svg" height="20" /> `> demo --watch`
+<img width="100%" src="./assets/h_demo.svg" alt="demo --watch" />
 
 <div align="center">
-
-<!-- Placeholder: "Big Buck Bunny" (Blender Foundation, CC-BY 3.0), an open-source film.
-     Replace the YouTube ID with your own demo video. -->
-<a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">
-  <img src="https://img.youtube.com/vi/aqz-KE-bpKQ/maxresdefault.jpg" alt="Watch demo" width="80%" style="border-radius:12px" />
-</a>
-<br/>
-<sub>▶️ Click to watch · <i>Big Buck Bunny © Blender Foundation, CC-BY 3.0 (replace with your own demo)</i></sub>
-
-<br/><br/>
-
-<!-- Native GitHub video: drag an .mp4 into the README editor on github.com,
-     then paste the generated link on its own line, e.g.
-     https://github.com/user-attachments/assets/YOUR-VIDEO-ID -->
-
-<img width="48%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
-<img width="48%" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" alt="Hacker animation" />
-
+<!-- Replace the link with your own demo video (YouTube or https://github.com/user-attachments/assets/...) -->
+<a href="https://portfolio-adeeb.vercel.app"><img width="100%" src="./assets/demo.svg" alt="Watch demo" /></a>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=637545" alt="divider" />
 
-## <img src="./assets/dot.svg" height="20" /> `> snake --eat-contributions`
+<img width="100%" src="./assets/h_snake.svg" alt="snake" />
 
 <div align="center">
 
@@ -132,14 +82,12 @@ const adeeb = {
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="140" alt="thanks" />
+<img width="100%" src="./assets/thanks.svg" alt="Thanks for visiting" />
 
-### ⭐ Like what you see? Star a repo or say hi!
-
-<img src="https://readme-jokes.vercel.app/api?bgColor=%230B0D07&textColor=%23C9D3B4&aColor=%237A8F57&borderColor=%23637545&hideBorder=false" alt="Dev joke" />
+<img src="https://readme-jokes.vercel.app/api?bgColor=%230B0D07&qColor=%23C9D3B4&textColor=%23C9D3B4&aColor=%2397A873&borderColor=%23637545&hideBorder=false" alt="Dev joke" />
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:637545,55:3e4a2b,100:0b0d07&section=footer&text=Keep%20Shipping%20%F0%9F%94%A5&fontColor=ffffff&fontSize=26&fontAlignY=70" alt="Footer wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:637545,55:3e4a2b,100:0b0d07&section=footer&text=Keep%20Shipping&fontColor=dde4cc&fontSize=26&fontAlignY=70" alt="Footer wave" />
 
 </div>
