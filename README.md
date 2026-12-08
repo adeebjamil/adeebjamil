@@ -3,6 +3,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:1a0000,45:8b0000,100:ff1e1e&text=ADEEB%20JAMIL&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Open-Source%20Enthusiast&descAlignY=62&descSize=20&animation=twinkling" alt="Adeeb Jamil banner" />
 
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="38" alt="wave" />
+
 <a href="https://adeebjamil.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=FF3B3B&center=true&vCenter=true&width=640&height=45&lines=Building+fast%2C+clean+web+experiences;Next.js+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TypeScript;Open+to+collaborations+and+ideas" alt="Typing intro" />
 </a>
@@ -24,6 +26,8 @@
 
 ## 🔴 `> whoami`
 
+<img align="right" width="320" alt="Coding" src="https://octodex.github.com/images/daftpunktocat-guy.gif" />
+
 ```ts
 const adeeb = {
   role:       "Full-Stack Developer",
@@ -37,6 +41,8 @@ const adeeb = {
 ```
 
 > 🩸 I build elegant, functional digital experiences, driven by curiosity and the urge to ship things that actually matter.
+
+<br clear="right"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
@@ -77,9 +83,59 @@ const adeeb = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
 
+## 🔴 `> featured --projects`
+
+<!-- Replace each placehold.co URL with a screenshot, e.g. ./assets/project1.png -->
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://adeebjamil.github.io"><img src="https://placehold.co/600x340/1a0000/ff1e1e?text=Project+1&font=montserrat" alt="Project 1" width="100%" /></a><br/>
+      <b>Portfolio Website</b><br/>
+      <sub>Next.js · Tailwind</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/adeebjamil"><img src="https://placehold.co/600x340/1a0000/ff3b3b?text=Project+2&font=montserrat" alt="Project 2" width="100%" /></a><br/>
+      <b>Project Two</b><br/>
+      <sub>React · Node.js</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/adeebjamil"><img src="https://placehold.co/600x340/1a0000/b30000?text=Project+3&font=montserrat" alt="Project 3" width="100%" /></a><br/>
+      <b>Project Three</b><br/>
+      <sub>MongoDB · Express</sub>
+    </td>
+  </tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
+
+## 🔴 `> demo --watch`
+
+<div align="center">
+
+<!-- Option A: clickable video thumbnail (works everywhere).
+     Replace VIDEO_ID with your YouTube ID. -->
+<a href="https://www.youtube.com/watch?v=VIDEO_ID">
+  <img src="https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg" alt="Watch demo" width="80%" />
+</a>
+
+<br/>
+
+<!-- Option B: native GitHub video. Drag an .mp4 into the README editor on github.com,
+     then paste the generated https://github.com/user-attachments/assets/... link on its own line:
+
+https://github.com/user-attachments/assets/YOUR-VIDEO-ID
+
+-->
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=ff1e1e" alt="divider" />
+
 <!-- ═══════════════ FOOTER ═══════════════ -->
 
 <div align="center">
+
+<img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="140" alt="thanks" />
 
 ### ⭐ Like what you see? Star a repo or say hi!
 
